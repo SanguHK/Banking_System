@@ -1,0 +1,411 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+   width: 100%;
+   height: 90px;
+   background-color: rgb(47, 133, 167);
+   display: flex;
+   
+    
+}
+.Container .logo{
+    display: flex;
+    align-items: center;
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+ 
+}
+img{
+    border-radius: 50%;
+    height: 90px;
+    flex-basis: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu{
+    display: flex;
+    flex-basis: 85%;
+    align-items: center;
+    justify-content: space-evenly;
+    text-decoration: none;
+    font-size: 20px;
+}
+.menu a{
+    text-decoration: none;
+}
+.menu a:hover{
+    border-bottom: 1px solid ;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbarContainer{
+    height: 70px;
+    width: 100%;
+    background-color: skyblue;
+    display: flex;
+}
+.navbarContainer .logo{
+    height: 70px;
+    flex-basis: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+.menu{
+    height: 60px;
+    flex-basis: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.menu a{
+    color: aliceblue;
+    font-size: 18px;
+    text-decoration: none;
+}
+.menu a:hover{
+     border-bottom: 1px solid aliceblue;
+}
+
+/* Login and Register CSS */
+
+.register-form {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #dbeafe, #bfdbfe);
+}
+
+.register-form fieldset {
+  width: 380px;
+  padding: 30px;
+  border: none;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.register-form h3 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #0d1f45;
+  margin-bottom: 25px;
+  padding: 0px 10px;
+}
+
+.register-form label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.register-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+.register-form button {
+  width: 48%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.register-form button:last-child {
+  margin-left: 4%;
+  background-color: #ef4444;
+}
+
+.register-form button:last-child:hover {
+  background-color: #dc2626;
+}
+
+/* Create Account CSS */
+
+.create-account{
+  width: 100%;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #dbeafe, #bfdbfe);
+}
+
+.create-account-header{
+  width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.create-account-header h2{
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+.create-account-header label{
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.create-account-header input,
+.create-account-header select{
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.create-account-header input:focus,
+.create-account-header select:focus{
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+.create-account-header button{
+  width: 48%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.create-account-header button:hover{
+  background-color: #1d4ed8;
+}
+
+.create-account-header button:last-child{
+  margin-left: 4%;
+  background-color: #ef4444;
+}
+
+.create-account-header button:last-child:hover{
+  background-color: #dc2626;
+}
+
+/* Display All Accounts */
+.accounts-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #f1f5f9;
+}
+
+.accounts-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.accounts-header button {
+  border: none;
+  outline: none;
+  background: #2563eb;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.accounts-header button:hover {
+  background: #1d4ed8;
+  transform: scale(1.03);
+}
+
+.accounts-header button a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.accounts-container-details{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.account-card {
+  width: 300px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  border-radius: 18px;
+  padding: 22px;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  transition: 0.3s;
+}
+
+.account-card:hover {
+  transform: translateY(-6px);
+}
+
+.account-card h2 {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: bold;
+}
+
+.account-card p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.account-card h3 {
+  font-size: 26px;
+  color: #00ffae;
+}
+
+.card-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.card-buttons button {
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: rgb(218, 209, 209);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-buttons button:nth-child(1) {
+  background: #4ce484;
+}
+
+.card-buttons button:nth-child(1):hover {
+  background: #16a34a;
+}
+
+.card-buttons button:nth-child(2) {
+  background: #ab6060;
+}
+
+.card-buttons button:nth-child(2):hover {
+  background: #dc2626;
+}
+
+.card-buttons button:nth-child(3) {
+  background: #085feb;
+}
+
+.card-buttons button:nth-child(3):hover {
+  background: #2563eb;
+}
+
+.card-buttons button:nth-child(4) {
+  background: #f59e0b;
+}
+
+.card-buttons button:nth-child(4):hover {
+  background: #d97706;
+}
+
+Card Buttons Trasactions */
+.transactions{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1px;
+
+} 
+.transactions input{
+  width: 100%;
+  margin-top: 10px;
+  /* background: transparent; */
+  
+  border-radius: 5px;
+  padding:8px;
+  background-color: rgb(165, 161, 83);
+  border: 2px solid  whitesmoke;
+  font-size:15px;
+  gap: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+
+.transactions button{
+  border-radius: 10px;
+  padding: 10px;
+  background-color: moccasin;
+  margin-top: 5px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  color: #0e67d4;
+  font-weight: 700;
+  /* margin-left: 70px; */
+
+
+}
+.transactions button:hover{
+  transform: scale(1.1);
+}
+
+
+

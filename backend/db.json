@@ -1,0 +1,92 @@
+{
+  "register": [
+    {
+      "name": "Sanganna ",
+      "email": "sangannasangu43@gmail.com",
+      "password": "123",
+      "id": "S0reE8BftC8"
+    },
+    {
+      "name": "Sharan",
+      "email": "sharan@gmail.com",
+      "password": "1234",
+      "id": "gHbOs3-zeGo"
+    },
+    {
+      "name": "arun",
+      "email": "arun@gmail.com",
+      "password": "12345",
+      "id": "__T6LEbO50U"
+    },
+    {
+      "name": "rahul",
+      "email": "rahul@gmail.com",
+      "password": "0123",
+      "id": "XjxeIsXga54"
+    }
+  ],
+  "accounts": [
+    {
+      "AccName": "Sharan",
+      "AccType": "Current",
+      "InitialBalance": 102999,
+      "id": "zcjKBBGYULo"
+    },
+    {
+      "AccName": "Vishwas",
+      "AccType": "Credit",
+      "InitialBalance": 1500000,
+      "id": "fdAHJA-0hhY"
+    },
+    {
+      "AccName": "Varun",
+      "AccType": "Credit",
+      "InitialBalance": 50000,
+      "id": "uq_30P_Rb2Y"
+    },
+    {
+      "AccName": "Dawood",
+      "AccType": "Current",
+      "InitialBalance": 2000,
+      "id": "uIARj3PDOdw"
+    }
+  ],
+  "transactions": [
+    {
+      "accountId": "zcjKBBGYULo",
+      "accountName": "Sharan",
+      "type": "Deposit",
+      "date": "5/28/2026, 12:10:17 PM",
+      "id": "AfG0q7vbipI"
+    },
+    {
+      "accountId": "zcjKBBGYULo",
+      "accountName": "Sharan",
+      "type": "Deposit",
+      "date": "5/28/2026, 12:11:36 PM",
+      "id": "tYrtGrk-QQ8"
+    },
+    {
+      "accountId": "uq_30P_Rb2Y",
+      "accountName": "Varun",
+      "type": "Deposit",
+      "date": "5/28/2026, 12:12:15 PM",
+      "id": "d0ljMwn2su8"
+    },
+    {
+      "accountId": "uq_30P_Rb2Y",
+      "accountName": "Varun",
+      "type": "Deposit",
+      "date": "5/28/2026, 12:14:55 PM",
+      "id": "bOgSaVDXuWQ"
+    },
+    {
+      "accountId": "uq_30P_Rb2Y",
+      "accountName": "Varun",
+      "type": "Deposit",
+      "date": "5/28/2026, 9:54:04 PM",
+      "id": "ukwQdZnufnY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
